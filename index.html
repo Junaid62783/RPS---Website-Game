@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ock Paper Scissors | Login</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://kit.fontawesome.com/adf0260252.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body>
+
+
+    <div class="login-container">
+
+        <!-- Left Section -->
+        <div class="login-left">
+
+            <div class="nav-logo">
+                <img src="assets/Game Icon.png" alt="">
+                <span>RPS GAME</span>
+            </div>
+
+            <div class="welcome-text">
+                <h1>Let's Play<br><span>Rock Paper Scissors!</span></h1>
+
+                <p>
+                    Challenge yourself, beat the computer
+                    and become the champion.
+                </p>
+            </div>
+
+            <div class="game-icons">
+                <span><button class="choice-btn" data-choice="scissors">
+
+                        <img src="assets/Rock Icon.png" alt="Scissors">
+
+                        <p>Scissors</p>
+
+                    </button>
+                </span>
+                <span><button class="choice-btn" data-choice="scissors">
+
+                        <img src="assets/Paper Icon.png" alt="Scissors">
+
+                        <p>Scissors</p>
+
+                    </button>
+                </span>
+                <span><button class="choice-btn" data-choice="scissors">
+
+                        <img src="assets/Scissors Icon.png" alt="Scissors">
+
+                        <p>Scissors</p>
+
+                    </button>
+                </span>
+            </div>
+
+        </div>
+
+
+        <!-- Right Section -->
+        <div class="login-right">
+
+            <div class="login-box">
+
+                <h2>Welcome Back!</h2>
+
+                <p class="subtitle">
+                    Login to continue your game.
+                </p>
+
+                <form id="loginForm">
+
+                    <!-- Username -->
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" id="username" placeholder="Enter your username" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-group">
+                        <label>Password</label>
+
+                        <div class="password-box">
+                            <input type="password" id="password" placeholder="Enter your password" required>
+
+                            <span id="togglePassword">👁</span>
+                        </div>
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-btn">
+                        Login Now →
+                    </button>
+
+                </form>
+
+                <p class="signup-text">
+                    New Player?
+                    <a href="#" id="signupLink">Create Account</a>
+                </p>
+
+                <p class="footer-text">
+                    © 2026 Rock Paper Scissors Game |Made By JaWorld
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript Link -->
+    <script src="JS/login.js"></script>
+
+
+</body>
+
+</html>

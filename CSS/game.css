@@ -1,0 +1,546 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0b0b18;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Game Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b77aff;
+}
+
+/* Logo Image */
+.nav-logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: 0.3s ease;
+    filter: drop-shadow(0 0 8px rgba(160, 80, 255, 0.5));
+}
+
+/* Hover Effect */
+.nav-logo img:hover {
+    transform: scale(1.12) rotate(5deg);
+    filter: drop-shadow(0 0 15px #a45bff);
+}
+/* Dashboard */
+.dashboard-container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b0b18, #15152c);
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 80px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.04);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-logo {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b77aff;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.player-name {
+    color: #d5c9f1;
+    font-size: 14px;
+}
+
+.logout-btn {
+    padding: 10px 22px;
+    border: 1px solid #a45bff;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #923cf5;
+    box-shadow: 0 0 15px rgba(160,80,255,0.5);
+}
+
+/* Main Content */
+.main-content {
+    max-width: 1150px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+/* Welcome Section */
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 35px;
+    border-radius: 18px;
+    background: linear-gradient(110deg, #5624a8, #251052);
+    border: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 30px;
+}
+
+.welcome-section h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.welcome-section h1 span {
+    color: #e1c2ff;
+}
+
+.welcome-section p {
+    color: #d6c6ef;
+    font-size: 14px;
+}
+
+.welcome-icon {
+    font-size: 55px;
+}
+
+/* Score Section */
+.score-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.score-card {
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.score-card:hover {
+    transform: translateY(-5px);
+    border-color: #9e5bff;
+    box-shadow: 0 8px 25px rgba(126,55,220,0.15);
+}
+
+.score-icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.score-card h3 {
+    color: #aaa7c2;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.score-card h2 {
+    font-size: 30px;
+    margin-top: 5px;
+    color: #bd8aff;
+}
+
+/* Game Section */
+.game-section {
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+}
+
+.game-heading h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.game-heading p {
+    font-size: 14px;
+    color: #aaa9bd;
+}
+
+/* Battle Area */
+.battle-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin: 40px 0;
+}
+
+.player-side,
+.computer-side {
+    text-align: center;
+}
+
+.battle-icon {
+    width: 125px;
+    height: 125px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto auto 15px;
+    font-size: 55px;
+    background: linear-gradient(145deg, #302050, #17172d);
+    border: 1px solid #7644bd;
+    box-shadow: 0 0 25px rgba(137,74,226,0.12);
+}
+
+.player-side h3,
+.computer-side h3 {
+    font-size: 18px;
+}
+
+.player-side p,
+.computer-side p {
+    color: #9694ad;
+    font-size: 12px;
+}
+
+.vs-text {
+    font-size: 27px;
+    font-weight: 800;
+    color: #b77aff;
+}
+
+
+/* Result Box */
+.result-box {
+    max-width: 550px;
+    margin: 0 auto 35px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(155,85,255,0.08);
+    border: 1px solid rgba(155,85,255,0.25);
+}
+
+.result-box h3 {
+    font-size: 20px;
+    color: #d3a9ff;
+    margin-bottom: 5px;
+}
+
+.result-box p {
+    font-size: 13px;
+    color: #aaa9bd;
+}
+
+/* Choice Buttons */
+.choice-heading h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.choice-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.choice-btn {
+    width: 130px;
+    height: 120px;
+    border-radius: 15px;
+    border: 1px solid rgba(172,106,255,0.4);
+    background: linear-gradient(145deg, #292044, #18182d);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice-btn span {
+    font-size: 38px;
+}
+
+.choice-btn p {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.choice-btn:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(145deg, #7938c9, #412078);
+    box-shadow: 0 8px 25px rgba(155,85,255,0.3);
+}
+
+/* Game Choice Icon */
+.choice-btn img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 0 12px rgba(150, 80, 255, 0.5));
+}
+
+/* Hover Animation */
+.choice-btn:hover img {
+    transform: translateY(-2px) scale(1.12);
+    filter: drop-shadow(0 0 20px rgba(150, 80, 255, 0.9));
+}
+
+/* Choice Button */
+.choice-btn {
+    width: 140px;
+    height: 150px;
+    border-radius: 18px;
+    border: 1px solid rgba(172, 106, 255, 0.4);
+    background: linear-gradient(145deg, #292044, #18182d);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Button Hover */
+.choice-btn:hover {
+    transform: translateY(-5px);
+    border-color: #bd7cff;
+    box-shadow: 0 0 25px rgba(155, 85, 255, 0.35);
+}
+
+/* Button Text */
+.choice-btn p {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+/* Reset Button */
+.reset-btn {
+    margin-top: 30px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    border: none;
+    background: #29253b;
+    color: #d6b8ff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #7938c9;
+    color: white;
+}
+
+/* Footer */
+.dashboard-footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #77758e;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 20px;
+        height: 70px;
+    }
+
+    .nav-logo {
+        font-size: 17px;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .player-name {
+        font-size: 11px;
+    }
+
+    .logout-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 25px 15px;
+    }
+
+    .welcome-section {
+        padding: 25px 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+
+    .welcome-icon {
+        font-size: 38px;
+    }
+
+    .score-section {
+        gap: 10px;
+    }
+
+    .score-card {
+        padding: 15px 10px;
+    }
+
+    .score-card h3 {
+        font-size: 11px;
+    }
+
+    .score-card h2 {
+        font-size: 23px;
+    }
+
+    .battle-area {
+        gap: 20px;
+    }
+
+    .battle-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 38px;
+    }
+
+    .vs-text {
+        font-size: 20px;
+    }
+
+    .game-section {
+        padding: 25px 15px;
+    }
+
+    .choice-buttons {
+        gap: 10px;
+    }
+
+    .choice-btn {
+        width: 100px;
+        height: 100px;
+        
+    }
+    .choice-btn p{
+       padding-bottom: 20px;
+        
+    }
+
+    .choice-btn span {
+        font-size: 30px;
+    }
+    .choice-btn img {
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.choice-btn:hover img {
+    transform: translateY(-2px) scale(0);
+    filter: drop-shadow(0 0 20px rgba(150, 80, 255, 0.9));
+}
+}
+
+@media (max-width: 400px) {
+
+    .choice-btn {
+        width: 85px;
+        height: 100px;
+    }
+
+    .choice-btn span {
+        font-size: 26px;
+    }
+
+    .choice-btn p {
+        font-size: 12px;
+    }
+
+    .battle-area {
+        gap: 12px;
+    }
+}
+/* Battle Area Images */
+
+.battle-icon img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    animation: iconPop 0.4s ease;
+    filter: drop-shadow(0 0 12px rgba(150, 80, 255, 0.5));
+}
+
+/* Image Animation */
+
+@keyframes iconPop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Choice Button Images */
+
+.choice-btn img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.choice-btn:hover img {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 15px #a45bff);
+}
+/* Selected Battle Icon */
+.battle-icon {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* Selected Image */
+.battle-icon img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 50%;
+}

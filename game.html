@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RPS Game | Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="CSS/game.css">
+    <script src="https://kit.fontawesome.com/adf0260252.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+
+            <div class="nav-logo">
+                <img src="assets/Game Icon.png" alt="">
+                <span>RPS GAME</span>
+            </div>
+
+            <div class="nav-right">
+
+                <span class="player-name">
+                    <i class="fa-solid fa-user"></i> <span id="playerName">Player</span>
+                </span>
+
+                <button class="logout-btn" id="logoutBtn">
+                    Logout ↗
+                </button>
+
+            </div>
+
+        </nav>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div>
+                    <h1>Welcome, <span id="welcomeName">Player</span>!</h1>
+
+                    <p>Ready to challenge the computer?</p>
+                </div>
+
+                <div class="welcome-icon">
+                    🏆
+                </div>
+
+            </section>
+
+
+            <!-- Score Cards -->
+            <section class="score-section">
+
+                <div class="score-card">
+                    <div class="score-icon">🏆</div>
+                    <h3>Total Wins</h3>
+                    <h2 id="wins">0</h2>
+                </div>
+
+                <div class="score-card">
+                    <div class="score-icon">😔</div>
+                    <h3>Total Losses</h3>
+                    <h2 id="losses">0</h2>
+                </div>
+
+                <div class="score-card">
+                    <div class="score-icon">🤝</div>
+                    <h3>Total Draws</h3>
+                    <h2 id="draws">0</h2>
+                </div>
+
+            </section>
+
+
+            <!-- Game Section -->
+            <section class="game-section">
+
+                <div class="game-heading">
+                    <h2>Rock Paper Scissors</h2>
+                    <p>Choose your move and beat the computer!</p>
+                </div>
+
+
+                <!-- Player vs Computer -->
+                <div class="battle-area">
+
+                    <div class="player-side">
+
+                        <div class="battle-icon" id="playerChoice">
+                            ❔
+                        </div>
+
+                        <h3>You</h3>
+                        <p>Player</p>
+
+                    </div>
+
+
+                    <div class="vs-text">
+                        VS
+                    </div>
+
+
+                    <div class="computer-side">
+
+                        <div class="battle-icon" id="computerChoice">
+                            🤖
+                        </div>
+
+                        <h3>Computer</h3>
+                        <p>AI Opponent</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Result -->
+                <div class="result-box" id="resultBox">
+
+                    <h3 id="resultText">
+                        Make Your First Move!
+                    </h3>
+
+                    <p id="resultMessage">
+                        Select Rock, Paper or Scissors below.
+                    </p>
+
+                </div>
+
+
+                <!-- Choice Buttons -->
+                <div class="choice-heading">
+                    <h3>Choose Your Weapon</h3>
+                </div>
+
+                <div class="choice-buttons">
+
+
+                    <span><button class="choice-btn" data-choice="rock">
+
+                            <img src="assets/Rock Icon.png" alt="Scissors">
+
+                            <p>Rock</p>
+
+                        </button></span>
+
+
+
+                    <span><button class="choice-btn" data-choice="paper">
+
+                            <img src="assets/Paper Icon.png" alt="Scissors">
+
+                            <p>Paper</p>
+
+                        </button></span>
+
+
+
+
+                    <span><button class="choice-btn" data-choice="scissors">
+
+                            <img src="assets/Scissors Icon.png" alt="Scissors">
+
+                            <p>Scissors</p>
+
+                        </button></span>
+                    
+                    
+
+                </div>
+
+
+                <!-- Reset Button -->
+                <button class="reset-btn" id="resetBtn">
+                    ↻ Reset Score
+                </button>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+
+                <p>© 2026 RPS GAME | Made By JaWorld</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="JS/game.js"></script>
+
+</body>
+
+</html>
